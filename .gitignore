@@ -1,0 +1,109 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.npm
+*.tgz
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+logs/
+*.log
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# 临时文件
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.iml
+.vim/
+
+# 构建输出
+dist/
+build/
+out/
+*.out
+
+# 测试覆盖率
+coverage/
+*.lcov
+.nyc_output/
+
+# 缓存
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+.tern-port
+.eslintcache
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# 项目特定 - 生成的大文件
+cli-beautified.js
+cli-formatted.js
+cli-deobfuscated*.js
+cli-no-shebang.js
+cli-header.txt
+
+# 拆分的模块目录（可选，如果要保留就注释掉）
+# cli-modules/
+# cli-modules-*/
+
+# 分析报告（可选，如果要保留就注释掉）
+# deobfuscation-stats.json
+# variable-map.json
+# analysis-report.json
+# call-graph.json
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# 压缩文件
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# 其他
+.history/
+.vscode-test/
+*.vsix
